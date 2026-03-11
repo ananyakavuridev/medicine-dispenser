@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Medicine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>Add Medicine</h1>
+
+    <input type="text" id="medName" placeholder="Medicine Name">
+
+    <select id="frequency">
+        <option value="">Select Frequency</option>
+        <option value="Daily">Daily</option>
+        <option value="Weekly">Weekly</option>
+        <option value="Monthly">Monthly</option>
+    </select>
+
+    <div id="weekdayContainer" style="display:none;">
+        <label>Select Days:</label><br>
+        <input type="checkbox" value="Monday"> Mon
+        <input type="checkbox" value="Tuesday"> Tue
+        <input type="checkbox" value="Wednesday"> Wed
+        <input type="checkbox" value="Thursday"> Thu
+        <input type="checkbox" value="Friday"> Fri
+        <input type="checkbox" value="Saturday"> Sat
+        <input type="checkbox" value="Sunday"> Sun
+    </div>
+
+    <div id="monthlyContainer" style="display:none;">
+        <label>Select Date(s):</label>
+        <input type="number" class="month-date" min="1" max="31" placeholder="Enter date">
+    </div>
+
+    <input type="number" id="times" min="1" max="10" placeholder="How many times?">
+
+    <div id="timeContainer"></div>
+
+    <button onclick="addMedicine()">Add Medicine</button>
+
+    <div id="medicineList"></div>
+
+    <br>
+    <a href="index.html" class="arrow-btn">⬅</a>
+</div>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+<script src="firebase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
